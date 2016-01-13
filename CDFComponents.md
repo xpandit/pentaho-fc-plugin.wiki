@@ -6,13 +6,15 @@ The Fusion Chart Plugin provides CDF components that can be used like any other 
 
 # XDashFusionChartsComponent
 
-# How to use #
-To use this component you have to create a CDF component with the following type: "FusionChartComponent".
+# XDashFusionChartsComponent
+
+## How to use ##
+To use this component you have to create a CDF component with the following type: "XDashFusionChartComponent".
 
 When defining a chart in the context of a dashboard you can define the chart parameters in a .xFusion file (local properties) or define them in the metalayer (instance properties). These two ways of defining the chart parameters can be associated to the FusionChart components by setting the _path_ property with the .xFusion file path and by setting the _chartDefinition_ property with the metalayer, respectively. You can see a chart definition below and find some examples in the path _bi-developers/fusion-samples/Dashboards_, or _public/plugin-samples/fusion-samples/Dashboards_ (Pentaho 5.0+).
 The global properties file stored on the plugin's root folder is still loaded at the beginning as in a standalone chart.
 
-## Example ##
+### Example ###
 ```
 var msColumnChart = {
     name: "columnChart",
