@@ -1,5 +1,10 @@
 # Summary #
-The Fusion Chart Plugin provides CDF component that can be used like any other CDF component.
+The Fusion Chart Plugin provides CDF components that can be used like any other CDF component. There are 2 type of components:
+
+* XDashFusionChartsComponent - The first component that was created which uses the synchronous version of CDF and has more built in functionality such as the fusioncharts.properties settiings and works mostly server side.
+* XDashFusionChartComponentAsync - The component created afterwards that uses CDF asynchronous version and has less built functionality but works on the client side and enables taking full advantage of FusionCharts features.
+
+# XDashFusionChartsComponent
 
 # How to use #
 To use this component you have to create a CDF component with the following type: "FusionChartComponent".
