@@ -6,8 +6,6 @@ The Fusion Chart Plugin provides CDF components that can be used like any other 
 
 # XDashFusionChartsComponent
 
-# XDashFusionChartsComponent
-
 ## How to use ##
 To use this component you have to create a CDF component with the following type: "XDashFusionChartComponent".
 
