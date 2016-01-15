@@ -5,7 +5,7 @@
 	- [CDF FusionChartComponent](CDFComponents)
 	- [Dashboard Designer EE Integration](IntegrationDDEE)
 	- [CDE Integration](IntegrationCDE)
-        - [CDE Parameters](CDEParameters)
+	- [CDE Parameters](CDEParameters)
 	- [Analyzer Integration](IntegrationAnalyzer)
 	- [Realtime Charts](RealtimeCharts)
 - [Technical Documentation](TechnicalDocumentation)
