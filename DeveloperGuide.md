@@ -35,4 +35,4 @@ After making the development:
 
 ## XDashFusionChartComponentAsync ##
 
-If the chart you want to add has a similar structure to the one already available you don't need to specify a new chart. All you need to do is use the name of your chart when defining it. If your chart has a different structure you will need to add a new switch to _XDashFusionComponentAsync.js_ that define the structure for the chart data that you will receive from the server. The model should be similar to the one already implemented. 
+If the chart you want to add has a similar structure to the one already available you don't need to specify a new chart. All you need to do is use the name of your chart when defining it. If your chart has a different structure you will need to add a new switch to _XDashFusionComponentAsync_ that define the structure for the chart data that you will receive from the server. The model should be similar to the one already implemented. 
