@@ -21,6 +21,8 @@
 
 # How to add new charts #
 
+## XDashFusionChartComponent ##
+
 If the chart you want to add has a similar XML structure to the ones already available, all you need to do is to add the new chart to the ChartType enum in the _ChartType.java_ file and recompile the code.
 
 If you want to add a chart or widget with a different XML structure from the ones who already exist, you will need to do some development on the _ChartFactoryWidget.java_ or _ChartFactoryChart.java_ files, depending on the kind of chart you want do add. Check some code examples on how to add an Angular Gauge or Bullet widgets in the _ChartFactoryWidget.java_ file.
@@ -30,3 +32,7 @@ The swf files associated to the new charts should be placed in the _fusioncharts
 After making the development:
   * Create a sample that tests the chart
   * Submit the code and the sample by opening an issue
+
+## XDashFusionChartComponentAsync ##
+
+If the chart you want to add has a similar structure to the one already available you don't need to specify a new chart. All you need to do is use the name of your chart when defining it. If your chart has a different structure you will need to add a new switch to _XDashFusionComponentAsync.js_ that define the structure for the chart data that you will receive from the server. The model should be similar to the one already implemented. 
