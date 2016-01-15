@@ -4,11 +4,8 @@
 
 To use the theme property you need to add the theme file as a resource to your CDE file and them simply use the theme name in the property.
 
-
-### Callback Functions ###
-The Callback Functions where developed to give the user the ability to apply properties to a specific proportion of the data. To use the function you need to define a function with one argument and use the argument to apply new properties to your data.
-
 ### Script Properties ###
+
 Since the user can use all the FusionChart properties, we could not define them all in the CDE compomenent because it would be a really big list. So we implemented Script Properties were you can specefy properties that we did not implement, simply creating a Object with the properties you want.
 
 #### Example (Chart Script Properties) ####
@@ -19,6 +16,10 @@ Since the user can use all the FusionChart properties, we could not define them 
   is3d: "1"
 } 
 ```
+
+### Callback Functions ###
+
+The Callback Functions where developed to give the user the ability to apply properties to a specific proportion of the data. To use the function you need to define a function with one argument and use the argument to apply new properties to your data.
 
 #### Example ####
 ```javascript
