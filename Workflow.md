@@ -36,3 +36,16 @@ The XML is the output of the plugin which is sent as a response to the browser. 
 
 # XDashFusionChartComponentAsync #
 
+## Workflow details ##
+
+### Load Properties ###
+This process is similar to the _XDashFusionChartComponent_ the only difference is that in the chart properties you need to specify that you want to use the new _XDashFusionChartComponentAsync_. We also included a 'new' method to load properties to the chart by using the FusionCharts 'theme' property. So if you want to define properties to apply to all your charts, create a new theme and apply it to all of them.
+
+### Obtain Data (CDA) ###
+Using the chart properties the _triggerQuery_ method retrieves the chart that will be used to create the chart dataset. 
+
+### Generate JSON ###
+After the retrieval of the data, the component generates the JSON structure that will be used as the chart dataset and gets the properties ready to render the chart.
+
+### Render Chart ###
+After everything is ready the component renders the chart.
