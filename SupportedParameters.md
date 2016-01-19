@@ -83,7 +83,7 @@ The parameters used in the `dataSetProperties` will be applied to all nodes if y
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
-| Node Call back | nodeCallback | function()  | no  | -  | FusionCharts attributes used in `data` object  | nodeCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
+| Data Set Call back | dataSetCallback | function()  | no  | -  | FusionCharts attributes used in `data` object  | dataSetCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
 
 ## List of Connectors parameters ##
 The parameters used in the `connectorsProperties` will be applied to all connectors if you want to apply the parameter to a specific connector use the following parameters.
