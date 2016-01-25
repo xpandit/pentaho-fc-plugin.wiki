@@ -67,7 +67,7 @@ This list contains special parameters and the main regular parameters.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
-| Data Access ID  | dataAccessId | int()  | yes  | -  | define which data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
+| Data Access ID  | dataAccessId | int | yes  | -  | define which data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
 | CDA File Path  | path  | String | yes | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Connectors Data Access ID  | connectorsDataAccessId | int  | yes (for charts with connectors) | -  | define which data access to be used in Connectors CDA file&nbsp;  | connectorsDataAccessId=2 | -  |
 | Connectors CDA File Path  | connectorsPath  | String | no | path parameter  | Path of CDA file for Connectors Data  | connectorsPath=/path/DragNodeChart.cda  | -  |
@@ -97,6 +97,8 @@ The parameters used in the `connectorsProperties` will be applied to all connect
 ## List of Trendlines parameters ##
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Data Access ID  | dataAccessId | int | no  | -  | define which data access to be used in CDA file&nbsp;  | dataAccessId=5 | -  |
+| CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Draw Vertical trendlines | vertical | int  | no  | -  | Draw vertical or horizontal trendlines | vertical: "1" | 0 (horizontal), 1 (vertical) |
 | Vertical Trendlines | vtrendlines | Array  | no  | -  | Draw the vertical trendlines specified in the array | vtrendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
 | Horizontal Trendlines | trendlines | Array  | no  | -  | Draw the horizontal trendlines specified in the array | trendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
@@ -110,6 +112,8 @@ If you use trendlines, parameters can't be applies to all trendlines. If you wan
 ## List of Labels parameters ##
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Data Access ID  | dataAccessId | int | no  | -  | define which data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
+| CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Labels | labels | Object | no  | -  | Draw the labels specified in the Object | labels: {label: [{	text: "External Network",x: "12",y: "99",color: "000000",fontsize: "18"},...]}| - |
 
 If you use labels, parameters can't be applies to all labels. If you want to apply parameters to labels use the following parameters.
