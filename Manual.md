@@ -66,6 +66,10 @@
   - Start Pentaho Server
 
 ## Installing FusionCharts XT ##
+Use the FusionCharts XT installation to install the zip (Available in Tools -> FusionCharts Manager)
+
+**OR**
+
   1. Extract the zip files provided by FusionCharts Team
     1. If you are installing a package you'll need to do these steps for every file provided (charts, widgets, maps, ...)
   1. Look for the directory where the _`*`.js_ files are
