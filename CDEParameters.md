@@ -2,7 +2,7 @@
 
 ### Theme ###
 
-To use the theme property you need to add the theme file as a resource to your CDE file and them simply use the theme name in the property.
+To use the theme property you need to add the theme file as a resource to your CDE file and then simply use the theme name in the property.
 
 ### Script Properties ###
 
