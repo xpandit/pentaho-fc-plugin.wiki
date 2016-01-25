@@ -69,6 +69,8 @@ This list contains special parameters and the main regular parameters.
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
 | Data Access ID  | dataAccessId | int()  | yes  | -  | define witch data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
 | CDA File Path  | path  | String | yes | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
+| Connectors Data Access ID  | connectorsDataAccessId | int  | yes (for charts with connectors) | -  | define witch data access to be used in Connectors CDA file&nbsp;  | connectorsDataAccessId=2 | -  |
+| Connectors CDA File Path  | connectorsPath  | String | no | path parameter  | Path of CDA file for Connectors Data  | connectorsPath=/path/DragNodeChart.cda  | -  |
 | Width | width | int  | yes  | - | chart width | width=200 | -  |
 | Height  | height  | int  | yes  | - | chart height | height=200 | -  |
 | Chart Type | chartType | string  | yes  | -  | chart type  | chartType: "DragNode" | see supported charts  |
