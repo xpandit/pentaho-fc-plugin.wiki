@@ -58,23 +58,25 @@ var DragNode = {
 
 var MetaLayerFusionCharts={
   DragNode: {
-  		height       : "600",
-  		width        : "900",
-  		chartType    : "DragNode",
-  		path         : "/public/plugin-samples/fusion-charts/Fusion Charts/DragNodeChart.cda",
-  		dataAccessId : "1",
-  		chartProperties: {
-  			palette: "2",
-  			xaxisminvalue: "0",
-  			xaxismaxvalue: "100",
-  			yaxisminvalue: "0",
-  			yaxismaxvalue: "100",
-  			is3d: "0",
-  			showformbtn: "0",
-  			viewmode: "0",
-  		},
-  		dataSetProperties : {...},
-      connectorsProperties: {...},
+  	height       : "600",
+  	width        : "900",
+  	chartType    : "DragNode",
+  	path         : "/public/plugin-samples/fusion-charts/Fusion Charts/DragNodeChart.cda",
+  	dataAccessId : "1",
+        connectorsDataAccessId: "2",
+  	chartProperties: {
+  		palette: "2",
+  		xaxisminvalue: "0",
+  		xaxismaxvalue: "100",
+  		yaxisminvalue: "0",
+  		yaxismaxvalue: "100",
+  		is3d: "0",
+  		showformbtn: "0",
+  		viewmode: "0",
+  	},
+  	dataSetProperties : {...},
+        connectorsProperties: {...},
       ...
+    }
 }
 ```
