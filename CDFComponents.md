@@ -63,7 +63,7 @@ var MetaLayerFusionCharts={
   	chartType    : "DragNode",
   	path         : "/public/plugin-samples/fusion-charts/Fusion Charts/DragNodeChart.cda",
   	dataAccessId : "1",
-        connectorsDataAccessId: "2",
+  	connectorsDataAccessId: "2",
   	chartProperties: {
   		palette: "2",
   		xaxisminvalue: "0",
@@ -75,7 +75,7 @@ var MetaLayerFusionCharts={
   		viewmode: "0",
   	},
   	dataSetProperties : {...},
-        connectorsProperties: {...},
+  	connectorsProperties: {...},
       ...
     }
 }
