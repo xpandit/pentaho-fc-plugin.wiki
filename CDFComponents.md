@@ -97,7 +97,7 @@ you can get all the properties you want from your CDA query. The only thing you 
 
 
 | **x**  | **y**  | **id**  | **shape** | **radius** |**imageurl**|
-|:----------:|:---------:|:---------:|:---------:|:---------:|
+|:----------:|:---------:|:---------:|:---------:|:---------:|:---------:|
 | 5 | 20 | "pc1" | "circle" | 40 | null |
 | 10 | 20 | "pc2" | "circle" | 20 | null |
 | 5 | 40 | "pc3" | null | null | "/explore/Resources/desktop.png" |
