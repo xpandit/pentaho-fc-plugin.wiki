@@ -95,13 +95,13 @@ you can get all the properties you want from your CDA query. The only thing you 
 | 2015 | 3045214 |
 | .. | .. |
 
-**OR**
 
-| **x**  | **y**  | **id**  | **shape** | **radius** |
+| **x**  | **y**  | **id**  | **shape** | **radius** |**imageurl**|
 |:----------:|:---------:|:---------:|:---------:|:---------:|
-| 5 | 20 | "pc1" | "circle" | 40 |
-| 10 | 20 | "pc2" | "circle" | 20 |
-| .. | .. | .. | .. | .. |
+| 5 | 20 | "pc1" | "circle" | 40 | null |
+| 10 | 20 | "pc2" | "circle" | 20 | null |
+| 5 | 40 | "pc3" | null | null | "/explore/Resources/desktop.png" |
+| .. | .. | .. | .. | .. | 
 
 **2. Through the Call back functions.**
 Simple define the function and you are able to add properties to a specific chunk of data or to all of them.
