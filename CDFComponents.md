@@ -80,3 +80,60 @@ var MetaLayerFusionCharts={
     }
 }
 ```
+
+## Add properties to your data ##
+This can be done in two ways. 
+
+**1. Through the CDA query**
+You can get all the properties you want from your CDA query. The only thing you need to do is give the column the name of the property (whether by using labels or giving the column the name of the property) and it will mapped as a property and added to your data.
+
+### Examples ###
+| **label**  | **value**  |
+|:----------:|:---------:|
+| 2013 | 2521051 |
+| 2014 | 3524782 |
+| 2015 | 3045214 |
+| .. | .. |
+
+** OR **
+
+| **x**  | **y**  | **id**  | **shape** | **radius** |
+|:----------:|:---------:|:---------:|:---------:|
+| 5 | 20 | "pc1" | "circle" | 40 |
+| 10 | 20 | "pc2" | "circle" | 20 |
+| .. | .. | .. | .. | .. |
+
+**2. Through the Call back functions**
+You can use the Call back functions. Simple define the function and you are able to add properties to a specific chunk of data or to all of them.
+```javascript
+dataSetCallback: function(data) {
+				if(data.id == "null" || data.id == "null2" || data.id == "null3"){
+					data.width= "50";
+					data.height = "40";
+					data.alpha = "0";
+					data.allowdrag = "0";
+				}else{
+					if(data.id == "pc1"){
+						data.width = "110";
+						data.height = "90";
+						data.imagenode = "1";
+						data.imageurl = "http://www.fusioncharts.com/explore/Resources/desktop.png";
+						data.tooltext = "Name: PC1 <br> IP: 202.11.32.123 <br> Owner: Harry Mac";
+						// apply a Javascript link to node with the data as a argument
+						data.link = "JavaScript:nodelink("+JSON.stringify(data)+")";
+						data.color="FE3233";
+						data.alpha = "0"
+						data.labelalign = "top";
+						data.imagealign = "middle";
+						data.imagewidth = "107";
+						data.imageheight = "67";
+						data.allowdrag = "1"
+					}else{
+						// apply a webpage link to a node
+						if(data.name == "Internet"){data.link = "n-http://www.fusioncharts.com/charts/drag-node-charts/";}
+						data.shape= "circle";
+						data.radius = "40";
+					}
+				}
+			}
+```
