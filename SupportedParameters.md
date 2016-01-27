@@ -80,18 +80,27 @@ This list contains special parameters and the main regular parameters.
 | Trendlines Properties | trendlinesProperties | Object | no  | -  | cda parameters to extract trendlines or list of trendlines |trendlinesProperties:{path:"/path/DragNodeChart.cda",dataAccessId: "2",vertical:"1",...}| -  |
 | Labels Properties | labelsProperties | Object | no  | -  | cda parameters to extract labels or list of labels |labelsProperties:{path:"/path/DragNodeChart.cda",dataAccessId: "3",...}| -  |
 
-## List of Data Set parameters ##
-The parameters used in the `dataSetProperties` will be applied to all nodes if you want to apply the parameter to a specific node use the following parameters.
+## List of Chart parameters ##
+The parameters used in the `chartProperties` will be applied to the chart. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `chart`.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| FusionCharts `chart` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `chart` object  | chartProperties:{is3d: "0",showformbtn: "0",viewmode: "0"} | -  |
+
+## List of Data Set parameters ##
+The parameters used in the `dataSetProperties` will be applied to all nodes if you want to apply the parameter to a specific node use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `dataset` or `data` if you want to use it in the `dataSetCallback` function.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| FusionCharts `dataset` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `dataset` object  | dataSetProperties:{plotborderalpha : "1",allowdrag: "1"} | -  |
 | Data Set Call back | dataSetCallback | function()  | no  | -  | FusionCharts attributes used in `data` object  | dataSetCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
 
 ## List of Connectors parameters ##
-The parameters used in the `connectorsProperties` will be applied to all connectors if you want to apply the parameter to a specific connector use the following parameters.
+The parameters used in the `connectorsProperties` will be applied to all connectors if you want to apply the parameter to a specific connector use the following parameters.To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `connectors` or `connector` if you want to use it in the `connectorCallback` function.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| FusionCharts `connectors` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `connectors` object  | chartProperties:{stdthickness: "5"} | -  |
 | Connector Call back | connectorCallback | function()  | no  | -  | FusionCharts attributes used in `connector` object | connectorCallback: function (data){data.arrowatstart = "0";data.arrowatend = "0";} | -  |
 
 ## List of Trendlines parameters ##
@@ -103,7 +112,7 @@ The parameters used in the `connectorsProperties` will be applied to all connect
 | Vertical Trendlines | vtrendlines | Array  | no  | -  | Draw the vertical trendlines specified in the array | vtrendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
 | Horizontal Trendlines | trendlines | Array  | no  | -  | Draw the horizontal trendlines specified in the array | trendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
 
-If you use trendlines, parameters can't be applies to all trendlines. If you want to apply parameters to trendlines use the following parameters.
+If you use trendlines, parameters can't be applies to all trendlines. If you want to apply parameters to trendlines use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `line`.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
@@ -116,7 +125,7 @@ If you use trendlines, parameters can't be applies to all trendlines. If you wan
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Labels | labels | Object | no  | -  | Draw the labels specified in the Object | labels: {label: [{	text: "External Network",x: "12",y: "99",color: "000000",fontsize: "18"},...]}| - |
 
-If you use labels, parameters can't be applies to all labels. If you want to apply parameters to labels use the following parameters.
+If you use labels, parameters can't be applies to all labels. If you want to apply parameters to labels use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `label`.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
