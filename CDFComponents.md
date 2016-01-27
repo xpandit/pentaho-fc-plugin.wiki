@@ -85,7 +85,7 @@ var MetaLayerFusionCharts={
 This can be done in two ways. 
 
 **1. Through the CDA query**
-You can get all the properties you want from your CDA query. The only thing you need to do is give the column the name of the property (whether by using labels or giving the column the name of the property) and it will mapped as a property and added to your data.
+you can get all the properties you want from your CDA query. The only thing you need to do is give the column the name of the property (whether by using labels or giving the column the name of the property) and it will mapped as a property and added to your data.
 
 ### Examples ###
 | **label**  | **value**  |
@@ -103,8 +103,8 @@ You can get all the properties you want from your CDA query. The only thing you 
 | 10 | 20 | "pc2" | "circle" | 20 |
 | .. | .. | .. | .. | .. |
 
-**2. Through the Call back functions**
-You can use the Call back functions. Simple define the function and you are able to add properties to a specific chunk of data or to all of them.
+**2. Through the Call back functions.**
+Simple define the function and you are able to add properties to a specific chunk of data or to all of them.
 ```javascript
 dataSetCallback: function(data) {
 				if(data.id == "null" || data.id == "null2" || data.id == "null3"){
