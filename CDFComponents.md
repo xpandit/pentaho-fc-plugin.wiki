@@ -137,3 +137,187 @@ dataSetCallback: function(data) {
 				}
 			}
 ```
+
+## How are the properties in the CDA changed to your chart ##
+
+For most of the charts the properties that you give us through CDA are mapped directly to the properties.
+
+#### Example ####
+
+If you give us the following columns for the dataset:
+
+| **label**  | **value**  |
+|:----------:|:---------:|
+| 2013 | 2521051 |
+| 2014 | 3524782 |
+| 2015 | 3045214 |
+| .. | .. |
+
+It will be converted as a JSON Object and used in the Dataset:
+
+```javascript
+...
+dataset : {
+  ...
+  data:[
+    {
+      label: "2013",
+      value: "2521051"
+    },
+    {
+      label: "2014",
+      value: "3524782"
+    },
+    {
+      label: "2015",
+      value: "3045214"
+    }
+  ]
+}
+...
+```
+
+### Charts with series ###
+
+For charts with series we needed to separate the parameters for the series and the parameters for the data. So in the CDA you specify all the parameters for the data plus the seriesname column.
+
+#### Example ####
+
+If you give us the following columns for the dataset:
+
+| **seriesname**  | **x**  | **y**  | **z**  |
+|:----------:|:---------:|:---------:|:---------:|
+| Adidas | 60 | 18500| 26 |
+| Fila | 65 | 10500 | 8 |
+| Lotto | 43 | 8750 | 5 |
+| .. | .. | .. | .. |
+
+It will be converted as a JSON Object and used in the Dataset:
+
+```javascript
+...
+dataset :[
+  {
+    seriesname: "Adidas",
+    data:[
+      {
+        x: "60",
+        y: "18500",
+        z: "26"
+      }
+    ]
+  },
+  {
+    seriesname: "Fila",
+    data:[
+      {
+        x: "65",
+        y: "10500",
+        z: "8"
+      }
+    ]
+  },
+  {
+    seriesname: "Lotto",
+    data:[
+      {
+        x: "43",
+        y: "8750",
+        z: "5"
+      }
+    ]
+  },
+  ...
+]
+...
+```
+
+But this does not apply to all charts.
+**Why?**
+This charts are in most cases used to compare the one measure in one dimension (seriesname).
+Other charts are better to compare different measures so we defined a different procedure for those charts data. In those charts the columns names will be the chart seriesname and the values will be the values for those series.
+
+#### Example ####
+
+If you give us the following columns for the dataset:
+
+| **Revenues**  | **Profits**  | **Profit %**  |
+|:----------:|:---------:|:---------:|
+| 15000 | 1000 | 6.66 |
+| 16000 | 4000 | 25 |
+| 16000 | 1000 | 6.25 |
+| 19000 | 4000 | 21.06 |
+| .. | .. | .. |
+
+It will be converted as a JSON Object and used in the Dataset:
+
+```javascript
+dataset :[
+  {
+    seriesname: "Revenues",
+    data:[
+      {
+        value: "15000"
+      },
+      {
+        value: "16000"
+      },
+      {
+        value: "16000"
+      },
+      ...
+    ]
+  },
+  {
+    seriesname: "Profits",
+    data:[
+      {
+        value: "1000"
+      },
+      {
+        value: "4000"
+      },
+      {
+        value: "1000"
+      },
+      ...
+    ]
+  },
+  {
+    seriesname: "Profit %",
+    data:[
+      [
+        {
+          value: "6.66"
+        },
+        {
+          value: "25"
+        },
+        {
+          value: "6.25"
+        },
+        ...
+      ]
+    ]
+  },
+  ...
+]
+
+```
+
+The charts were this rule is applied are:
+* [Multi-series 2D Single Y Combination Chart (Column + Line + Area)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscombi2d)
+* [Multi-series 3D Single Y Combination Chart (Column + Line + Area)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscombi3d)
+* [Multi-series Column 3D + Line - Single Y Axis](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscolumnline3d)
+* [Stacked Column2D + Line single Y Axis](http://www.fusioncharts.com/dev/chart-attributes.html?chart=stackedcolumn2dline)
+* [Stacked Column3D + Line single Y Axis](http://www.fusioncharts.com/dev/chart-attributes.html?chart=stackedcolumn3dline)
+* [Multi-series 2D Dual Y Combination Chart (Column + Line + Area)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscombidy2d)
+* [Multi-series Column 3D + Line - Dual Y Axis](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscolumn3dlinedy)
+* [Stacked Column 3D + Line Dual Y Axis](http://www.fusioncharts.com/dev/chart-attributes.html?chart=stackedcolumn3dlinedy)
+* [Scroll Combination 2D (Single Y)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=scrollcombi2d)
+* [Scroll Combination 2D (Dual Y)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=scrollcombidy2d)
+* [Drag-able Column 2D Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=dragcolumn2d)
+* [Drag-able Line 2D Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=dragline)
+* [Drag-able Area 2D Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=dragarea)
+* [Radar Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=radar)
+* [Step Line Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=msstepline)
