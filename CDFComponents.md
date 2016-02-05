@@ -234,7 +234,7 @@ dataset :[
 
 But this does not apply to all charts.
 **Why?**
-This charts are in most cases used to compare the one measure in one dimension (seriesname).
+This charts are in most cases used to compare one measure in one dimension (seriesname).
 Other charts are better to compare different measures so we defined a different procedure for those charts data. In those charts the columns names will be the chart seriesname and the values will be the values for those series.
 
 #### Example ####
@@ -305,7 +305,7 @@ dataset :[
 
 ```
 
-The charts were this rule is applied are:
+The charts where this rule is applied are:
 * [Multi-series 2D Single Y Combination Chart (Column + Line + Area)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscombi2d)
 * [Multi-series 3D Single Y Combination Chart (Column + Line + Area)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscombi3d)
 * [Multi-series Column 3D + Line - Single Y Axis](http://www.fusioncharts.com/dev/chart-attributes.html?chart=mscolumnline3d)
