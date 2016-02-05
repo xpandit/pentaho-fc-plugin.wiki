@@ -2,6 +2,7 @@
 
 | Release | Date | Description | Files | Release Notes |
 |:--------|:-----|:------------|:------|:--------------|
+| 4.1.1| 04/02/2016 |Fixed key insertion problems |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | Fixed key insertion problems on Pentaho 6 EE |
 | 4.1.0| 25/01/2016 | New Component; Drag Node Chart compatibility |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | New Component (XDashFusionChartComponentAsync) to render chart client side with Drag Node Chart compatibility |
 | 4.0.0| 13/01/2016 | Pentaho 6.0 compatibility |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) |
 | 3.0.10| 02/10/2015 | Fix Analyzer Gauge and Manager Dashboard | [![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | [Issue 145](https://github.com/xpandit/pentaho-fc-plugin/issues/145) - Fix FusionCharts Manager dashboard<br/>[Issue 149](https://github.com/xpandit/pentaho-fc-plugin/issues/149) - Fix Gauge and Bullet on Analyzer |
