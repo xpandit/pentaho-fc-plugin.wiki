@@ -186,7 +186,7 @@ If you use labels, parameters can't be applies to all labels. If you want to app
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
 | Categories Call back | categoriesCallback | function()  | no  | -  | FusionCharts attributes used in `categories` for charts with multiple categories | categoriesCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
 | Category Call back | categoryCallback | function()  | no  | -  | FusionCharts attributes used in `category` | categoryCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
-| Category Call back | categoryCallback | function()  | no  | -  | FusionCharts attributes used in `category` object for charts with multiple categories | dataCallback(groupName,data){if(seriesname === "Previous Year"){if(data.value < 12000){data.color = "FF0000";}}| -  |
+| Category Call back | categoryCallback | function()  | no  | -  | FusionCharts attributes used in `category` object for charts with multiple categories | categoryCallback(groupName,data){if(seriesname === "Previous Year"){if(data.value < 12000){data.color = "FF0000";}}| -  |
 
 ## List of TrendPoints parameters ##
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
