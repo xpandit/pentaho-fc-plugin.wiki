@@ -206,7 +206,7 @@ If you use labels, parameters can't be applies to all labels. If you want to app
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
 | Data Access ID  | dataAccessId | int | no  | -  | define which data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
-| Color Range | colorRange | Object | no  | -  | Draw the Color Range specified in the Object | trendPoint: {colorRange: {	text: "External Network",...}| - |
+| Color Range | colorRange | Object | no  | -  | Draw the Color Range specified in the Object |  colorRange: {	color: [{"minValue": "0","maxValue": "45",...},...]| - |
 
  If you want to apply parameters to a specific category use the following parameters.
 
