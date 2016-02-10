@@ -118,7 +118,7 @@ The parameters used in the `chartProperties` will be applied to the chart. To se
 | FusionCharts `chart` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `chart` object  | chartProperties:{is3d: "0",showformbtn: "0",viewmode: "0"} | -  |
 
 ## List of Data Set parameters ##
-The parameters used in the `dataSetProperties` will be applied to all nodes if you want to apply the parameter to a specific node use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `dataset` or `data` if you want to use it in the `dataSetCallback` function.
+The parameters used in the `dataSetProperties` will be applied to the entire dataset if you want to apply the parameter to a specific data set use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `dataset` or `data` if you want to use it in the `dataSetCallback` function.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
@@ -141,7 +141,7 @@ The parameters used in the `connectorsProperties` will be applied to all connect
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Horizontal Trendlines | trendlines | Array  | no  | -  | Draw the horizontal trendlines specified in the array | trendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
 
-If you use trendlines, parameters can't be applies to all trendlines. If you want to apply parameters to trendlines use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `line`.
+If you use trendlines, parameters can't be applied to all of them. If you want to apply parameters to trendlines use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `line`.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
@@ -154,7 +154,7 @@ If you use trendlines, parameters can't be applies to all trendlines. If you wan
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Vertical Trendlines | vtrendlines | Array  | no  | -  | Draw the vertical trendlines specified in the array | vtrendlines:[{line:[{startvalue: "0",endvalue: "30"},...]| - |
 
-If you use trendlines, parameters can't be applies to all trendlines. If you want to apply parameters to trendlines use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `line`.
+If you use trendlines, parameters can't be applied to all of them. If you want to apply parameters to trendlines use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `line`.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
@@ -167,7 +167,7 @@ If you use trendlines, parameters can't be applies to all trendlines. If you wan
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Labels | labels | Object | no  | -  | Draw the labels specified in the Object | labels: {label: [{	text: "External Network",x: "12",y: "99",color: "000000",fontsize: "18"},...]}| - |
 
-If you use labels, parameters can't be applies to all labels. If you want to apply parameters to labels use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `label`.
+If you use labels, parameters can't be applied to all labels. If you want to apply parameters to them use the following parameters. To see all the available parameters for your chart go to the FusionCharts [List of Charts](http://www.fusioncharts.com/dev/getting-started/list-of-charts.html) select your chart and you can use all the parameters on the object `label`.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
@@ -180,7 +180,7 @@ If you use labels, parameters can't be applies to all labels. If you want to app
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Categories | categories | Object | no  | -  | Draw the categories specified in the Object | categories: {category: [{	text: "External Network",x: "12",y: "99",color: "000000",fontsize: "18"},...]}| - |
 
- If you want to apply parameters to a specific category use the following parameters.
+ If you want to apply parameters to a specific category object use the following parameters.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
@@ -195,7 +195,7 @@ If you use labels, parameters can't be applies to all labels. If you want to app
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | TrendPoint | trendPoint | Object | no  | -  | Draw the categories specified in the Object | trendPoint: {point: [{	text: "External Network"},...]}| - |
 
- If you want to apply parameters to a specific category use the following parameters.
+ If you want to apply parameters to a specific point object use the following parameters.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
@@ -208,8 +208,61 @@ If you use labels, parameters can't be applies to all labels. If you want to app
 | CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
 | Color Range | colorRange | Object | no  | -  | Draw the Color Range specified in the Object |  colorRange: {	color: [{"minValue": "0","maxValue": "45",...},...]| - |
 
- If you want to apply parameters to a specific category use the following parameters.
+ If you want to apply parameters to a specific color object use the following parameters.
 
 | **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
 |:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
 | Color Call back | colorCallback | function()  | no  | -  | FusionCharts attributes used in `color` | pointCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
+
+## List of Lineset parameters ##
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Data Access ID  | dataAccessId | int | no  | -  | define which data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
+| CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
+
+ If you want to apply parameters to a specific line object use the following parameters.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Line Set Callback | linesetCallback | function()  | no  | -  | FusionCharts attributes used in `lineset`object | linesetCallback: function(data){data.showValues = "0";} | -  |
+| Line Set Data Callback | linesetDataCallback | function()  | no  | -  | FusionCharts attributes used in `data`object inside `lineset` object | linesetCallback: function(seriesname,data){if(seriesname=="Profit %"){data.color = "FF0000";}} | -  |
+
+## List of Legend parameters ##
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Data Access ID  | dataAccessId | int | no  | -  | define which data access to be used in CDA file&nbsp;  | dataAccessId=2 | -  |
+| CDA File Path  | path  | String | no | path parameter  | Path of CDA file  | path=/path/DragNodeChart.cda  | -  |
+| Item | item | Object | no  | -  | Draw the items specified in the Object |  "item": [{"label": "Planned","color": "#008ee4"},{"label": "Actual","color": "#6baa01"},],| - |
+
+ If you want to apply parameters to a specific color object use the following parameters.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| Color Call back | colorCallback | function()  | no  | -  | FusionCharts attributes used in `color` | pointCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
+
+## List of Tasks parameters (Gantt Chart)##
+The Gantt chart does not have a dataset. Instead it has tasks. So like any other chart, to get the task for the gantt chart use use the Path and DataAccessId.
+
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| FusionCharts `tasks` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `tasks` object  | tasksProperties:{plotborderalpha : "1",allowdrag: "1"} | -  |
+| Task Call back | taskCallback | function()  | no  | -  | FusionCharts attributes used in `task` object | taskCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
+
+## List of Processes parameters (Gantt Chart)##
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| FusionCharts `processes` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `processes` object  | processesProperties:{plotborderalpha : "1",allowdrag: "1"} | -  |
+| Process Call back | processCallback | function()  | no  | -  | FusionCharts attributes used in `process` object | processCallback: function(data) {if(data.id == "pc1"){data.width= "50";data.height = "40";}} | -  |
+
+## List of Datatable parameters (Gantt Chart)##
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| FusionCharts `datatable` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `datatable` object  | datatableProperties:{plotborderalpha : "1",allowdrag: "1"} | -  |
+| Datacolumn Call back | datacolumnCallback | function()  | no  | -  | FusionCharts attributes used in `datacolumn` object | datacolumnCallback:function(data){data.bgcolor = "#eeeeee";data.headertext = data.headertext.replace(/ /g,"{br}");}| -  |
+| Text Callback | textCallback | function()  | no  | -  | FusionCharts attributes used in `text`object inside `datacolumn` object | textCallback: function(headertext,data){if(headertext === "Actual Start Date"){if(data.label === "26/4/2014"){data.bgcolor = "E44A00"; data.bgAlpha = "40";};};} | -  |
+
+## List of Milestones parameters (Gantt Chart)##
+| **Name**  | **Key**  | **Data Type**  | **Is Mandatory**  | **Default**  | **Description**  | **Example**  | **Available Values**  |
+|:----------|:---------|:---------------|:------------------|:-------------|:-----------------|:-------------|:----------------------|
+| FusionCharts `milestones` parameters | (paramerter name) | (parameter type) | no  | -  | FusionCharts parameters used in `milestones` object  | milestonesProperties:{plotborderalpha : "1"} | -  |
+| Milestone Call back | milestoneCallback | function()  | no  | -  | FusionCharts attributes used in `milestone` object inside the `milestones` object | milestoneCallback:function(data){data.color = "#eeeeee"}| -  |
