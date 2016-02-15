@@ -188,3 +188,6 @@ All maps are supported
   * [Select-Scatter Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=selectscatter)
   * [Waterfall / Cascade Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=waterfall2d)
   * [Kagi Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=kagi)
+
+### FusionMaps XT ###
+  * [All Maps Supported](http://www.fusioncharts.com/dev/getting-started/list-of-maps.html)
