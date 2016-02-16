@@ -2,7 +2,7 @@
 The Fusion Chart Plugin provides CDF components that can be used like any other CDF component. There are 2 type of components:
 
 * XDashFusionChartsComponent - The first component that was created which uses the synchronous version of CDF and has more built in functionality such as the fusioncharts.properties settiings and works mostly server side.
-* XDashFusionChartComponentAsync - The component created afterwards that uses CDF asynchronous version and has less built functionality but works on the client side and enables taking full advantage of FusionCharts features.
+* XPFusionChartComponent - The component created afterwards that uses CDF asynchronous version and has less built functionality but works on the client side and enables taking full advantage of FusionCharts features.
 
 # XDashFusionChartsComponent
 
@@ -37,11 +37,11 @@ var MetaLayerFusionCharts={
 }
 ```
 
-# XDashFusionChartComponentAsync
+# XPFusionChartComponent
 
 ## How to use ##
 
-To use the Async Component you have to create a CDF component with the type: "XDashFusionChartComponentAsync". You need to bear in mind that the list of supported charts is separate so please check the page [SupportedCharts](https://github.com/xpandit/pentaho-fc-plugin/wiki/SupportedCharts) on the correct section.
+To use the Async Component you have to create a CDF component with the type: "XPFusionChartComponent". You need to bear in mind that the list of supported charts is separate so please check the page [SupportedCharts](https://github.com/xpandit/pentaho-fc-plugin/wiki/SupportedCharts) on the correct section.
 
 In terms of parameters this component no longer supports the .xfusion files but instead allows you to leverage all FusionCharts functionality including themes. For more information on how to use the configuration check the correct section on [SupportedParameters](https://github.com/xpandit/pentaho-fc-plugin/wiki/SupportedParameters)
 
@@ -52,7 +52,7 @@ var DragNode = {
         htmlObject      : "DragNode",
         chartDefinition : MetaLayerCharts_xt.DragNode,
         executeAtStart  : true,
-        type            : "XDashFusionChartComponentAsync",
+        type            : "XPhFusionChartComponent",
     }
 ...
 
