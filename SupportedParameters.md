@@ -18,7 +18,7 @@ Unknown end tag for &lt;/chart&gt;
 ```
 For more regular parameters check the FusionCharts documentation.
 
-If you are using the **XDashFusionChartComponentAsync component** (see the list of supported charts on each component) the parameter usage becomes even more flexible. We still have special parameters that are interpreted by the FusionCharts component for Pentaho but regular parameters can be used beyond the chart properties. In order to do so we have created an object to store each type of parameter, whatever you place in here it is directly sent to the chart and thus you can leverage all FusionCharts functionality. The available configuration objects are:
+If you are using the **XPFusionChartComponent component** (see the list of supported charts on each component) the parameter usage becomes even more flexible. We still have special parameters that are interpreted by the FusionCharts component for Pentaho but regular parameters can be used beyond the chart properties. In order to do so we have created an object to store each type of parameter, whatever you place in here it is directly sent to the chart and thus you can leverage all FusionCharts functionality. The available configuration objects are:
   * chartProperties
   * dataSetProperties
   * connectorsProperties
@@ -36,7 +36,7 @@ If you are using the **XDashFusionChartComponentAsync component** (see the list 
 
 Each of these sections maps directly with the corresponding attributes section on the FusionCharts library. To check all available properties for each chart type go to [Fusion Charts Properties Documentation](http://www.fusioncharts.com/dev/chart-attributes.html?chart=dragnode)
 
-For more details on how to use check the section XDashFusionChartComponentAsync below.
+For more details on how to use check the section XPFusionChartComponent below.
 
 # XDashFusionChartComponent #
 
