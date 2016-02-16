@@ -34,7 +34,7 @@ Each class knows how to correctly handle the chart properties and data to genera
 ### Render Chart ###
 The XML is the output of the plugin which is sent as a response to the browser. On the browser the javascript function _renderChart()_ is called from file _standaloneChartRender.js_ and the Fusion Chart is rendered.
 
-# XDashFusionChartComponentAsync #
+# XPFusionChartComponent #
 
 ## Workflow details ##
 
