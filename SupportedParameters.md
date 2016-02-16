@@ -80,7 +80,7 @@ This list contains special parameters and the main regular parameters.
 |Prevent Cross-site scripting (XSS) | preventXSS| boolean | no  | false  | If set to true a regex is applied preventing the user from sending javascript code. If chart links and other javascript are met to be used they must be defined on server side parameters either through global settings or the xfusion file. Besides that chart properties are limited to characters and digits or single characters.  | preventXSS=true| true / false|
 |Regex that verifies XSS scripting | xssRegex| string | no  | false  | This regex is applied to all input parameters that come from the request, if any of them does not match an exception is thrown and the execution stops. The regex is only used if preventXSS is set to true.  If no regex is defined a default is applied. | xssRegex=[\\w;]**|[\\w,]**|[\\w\\&\\[\\]\\.]_|[\\w**]**|[\\w\\-]**|[\\w/]**_|  |
 
-# XDashFusionChartComponentAsync #
+# XPFusionChartComponent #
 
 ## List of parameters ##
 
