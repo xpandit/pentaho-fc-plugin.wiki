@@ -2,12 +2,16 @@
 
 - Install the plugin [DeveloperGuide](DeveloperGuide)
 - Update file system/pentaho-cdf-dd/resources/styles/Clean.html
-```
+```javascript
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 @HEADER@
 <script type='text/javascript' src="/pentaho/content/xfusion/JSClass/FusionCharts.js"></script>
 <script type="text/javascript" src="/pentaho/content/xfusion/js/XDashFusionChartComponent.js"></script>
 <script type="text/javascript" src="/pentaho/content/xfusion/js/CDE.js"></script>
+```
+For the __XPFusionChartComponent__ also add the following line
+```javascript
+<script type="text/javascript" src="/pentaho/content/xfusion/js/XPCharts.js"></script>
 ```
 - Restart Pentaho
 - Create a new dashboard using CDE
