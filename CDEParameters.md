@@ -1,4 +1,4 @@
-# XDashFusionChartComponentAsync #
+# XPFusionChartComponent #
 
 ### Theme ###
 
