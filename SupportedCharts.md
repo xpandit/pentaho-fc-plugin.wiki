@@ -54,7 +54,7 @@ The following charts and widgets are supported when using the Licensed FusionCha
 
 All maps are supported
 
-## XDashFusionChartComponentAsync ##
+## XPFusionChartComponent ##
 
 ### PowerCharts XT ###
 (Minimum Plugin Version: 4.1.0)
