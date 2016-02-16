@@ -321,3 +321,44 @@ The charts where this rule is applied are:
 * [Drag-able Area 2D Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=dragarea)
 * [Radar Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=radar)
 * [Step Line Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=msstepline)
+
+__Want to use one of this chart the other way or vice-versa?__
+
+You can. Just open the XPCharts.js file and change the type of your chart from "series" to "seriesColumn" if you want to specify the chart seriesname as the columns name or "seriesColumn" to "series" to use them the other way.
+
+__Example__
+Original:
+
+```javascript
+var XPCharts = {
+...
+  inversemsarea           : "series",  
+  inversemscolumn2d       : "series",  
+  inversemsline           : "series",  
+  selectscatter           : "series",  
+  mscombi2d               : "seriesColumn",  
+  mscombi3d               : "seriesColumn",  
+  mscolumnline3d          : "seriesColumn",  
+  stackedcolumn2dline     : "seriesColumn",  
+  stackedcolumn3dline     : "seriesColumn",  
+...
+}
+```
+
+Use Multi-series 3D Single Y Combination Chart (mscombi3d) with the column names has parameters:
+
+```javascript
+var XPCharts = {
+...
+  inversemsarea           : "series",  
+  inversemscolumn2d       : "series",  
+  inversemsline           : "series",  
+  selectscatter           : "series",  
+  mscombi2d               : "seriesColumn",  
+  mscombi3d               : "series",  
+  mscolumnline3d          : "seriesColumn",  
+  stackedcolumn2dline     : "seriesColumn",  
+  stackedcolumn3dline     : "seriesColumn",  
+...
+}
+```
