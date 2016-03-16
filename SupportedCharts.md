@@ -10,7 +10,7 @@ The following charts and widgets are supported when using the Licensed FusionCha
   * Column2D
   * Column3D
   * Pie3D
-  * Pie2D
+  * Pie2D (Analyzer)
   * Line (Analyzer)
   * Bar2D (Analyzer)
   * MSColumn2D (Analyzer)
@@ -41,7 +41,7 @@ The following charts and widgets are supported when using the Licensed FusionCha
   * VBullet (Analyzer)
   * HBullet
   * Bubble
-  * Funnel
+  * Funnel (Analyzer)
   * Pyramid
 
 ### Real Time ###
