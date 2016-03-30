@@ -2,7 +2,7 @@
 
 | Release | Date | Description | Files | Release Notes |
 |:--------|:-----|:------------|:------|:--------------|
-| 4.2.1| 15/03/2016 |Analyzer - New Features; Bug Fixes |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | Analyzer - Support Doughnut chart <br/> Analyzer - Support Pie chart <br/> Analyzer - Support Funnel chart <br/> Analyzer - Support Pyramid chart <br/> Analyzer - Support Pareto chart |
+| 4.2.1| 15/03/2016 |Analyzer - New Features; Bug Fixes |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | Analyzer - Support Doughnut chart <br/> Analyzer - Support Pie chart <br/> Analyzer - Support Funnel chart |
 | 4.1.1| 04/02/2016 |Fixed key insertion problems |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | Fixed key insertion problems on Pentaho 6 EE |
 | 4.1.0| 25/01/2016 | New Component; Drag Node Chart compatibility |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | New Component (XDashFusionChartComponentAsync) to render chart client side with Drag Node Chart compatibility |
 | 4.0.0| 13/01/2016 | Pentaho 6.0 compatibility |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) |
