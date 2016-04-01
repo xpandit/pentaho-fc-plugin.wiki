@@ -75,8 +75,8 @@ All maps are supported
   * [Pie 3D](http://www.fusioncharts.com/dev/chart-attributes.html?chart=pie3d)
   * [Doughnut 2D](http://www.fusioncharts.com/dev/chart-attributes.html?chart=doughnut2d)
   * [Doughnut 3D](http://www.fusioncharts.com/dev/chart-attributes.html?chart=doughnut3d)
-  * [Pareto 2D](http://www.fusioncharts.com/dev/chart-attributes.html?chart=pareto2d)
-  * [Pareto 3D](http://www.fusioncharts.com/dev/chart-attributes.html?chart=pareto3d)
+  * [Pareto 2D (Analyzer)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=pareto2d)
+  * [Pareto 3D (Analyzer)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=pareto3d)
 
 #### Multi-series Charts ####
 
@@ -152,7 +152,7 @@ All maps are supported
 
 #### Other Charts ####
   * [Funnel Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=funnel)
-  * [Pyramid Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=pyramid)
+  * [Pyramid Chart (Analyzer)](http://www.fusioncharts.com/dev/chart-attributes.html?chart=pyramid)
   * [Gantt Chart](http://www.fusioncharts.com/dev/chart-attributes.html?chart=gantt)
 
 ### PowerCharts XT ###
