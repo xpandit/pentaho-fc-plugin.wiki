@@ -1,7 +1,7 @@
 # Releases #
 
 | Release | Date | Description | Files | Release Notes |
-| ------------- |:-------------:| -----:|-----:|-----:|
+|:------------- |:-------------|:-----|:-----|:------------------|
 | 4.2.3| 28/12/2016 | New Features; Bug Fixes | | [Issue 180](https://github.com/xpandit/pentaho-fc-plugin/issues/180) - Support for relative paths when defining CDA files in CDE <br/> [Issue 181](https://github.com/xpandit/pentaho-fc-plugin/issues/181) - Definition of dependency files for CDE <br/> Improvements in build process |
 | 4.2.2| 16/10/2016 |New Features; Bug Fixes |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | Analyzer - Support trendlines on angular Gauge <br/> Analyzer - Support Pyramid chart <br/> Analyzer - Support Pareto chart <br/> Analyzer - Support to export charts as PNG and PDF <br/> Analyzer - Themes by chart <br/> Analyzer - Support for chart options and styles |
 | 4.2.1| 15/03/2016 |Analyzer - New Features; Bug Fixes |[![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en) | Analyzer - Support Doughnut chart <br/> Analyzer - Support Pie chart <br/> Analyzer - Support Funnel chart |
