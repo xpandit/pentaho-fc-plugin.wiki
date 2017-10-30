@@ -11,8 +11,8 @@
   1. Setup _build.properties_
     1. Specify your Pentaho solutions directory on _dir.solutions_
   1. Follow the instructions on the [Manual](Manual) to include support on xfusion files
-  1. Execute _ant_ default task (dist)
-  1. Execute _ant_ install to get the plugin and the samples copied to your Pentaho installation
+  1. Execute _ant_ default task (_dist_)
+  1. Execute _ant_ _install_ to get the plugin and the samples copied to your Pentaho installation
     1. In Pentaho 5.0+ you should upload the fusion_samples zip file to the _/public/plugin-samples_ folder
   1. Restart Pentaho
   1. Open the user console
