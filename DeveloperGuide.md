@@ -13,9 +13,9 @@
   1. Follow the instructions on the [Manual](Manual) to include support on xfusion files
   1. Execute _ant_ default task (_dist_)
   1. Execute _ant_ _install_ to get the plugin and the samples copied to your Pentaho installation
-    1. In Pentaho 5.0+ you should upload the fusion_samples zip file (it can be found at project_folder/dist/fusion_samples.zip) to the _/public/plugin-samples_ folder
+  1. 1. In Pentaho 5.0+ you should **upload **the fusion_samples zip file (it can be found at project_folder/dist/fusion_samples.zip) to the Pentaho User Console (PUC) _/public/plugin-samples_ folder
   1. Restart Pentaho
-  1. Open the user console
+  1. Open the Pentaho User Console
   1. Go to _bi-developers/fusion-samples_ or _/public/plugin-samples/fusion-charts (Pentaho 5.0+)_
   1. Double click on the available xfusion samples and CDE or CDF dashboards
 
