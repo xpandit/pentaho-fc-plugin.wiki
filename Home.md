@@ -4,6 +4,7 @@
 <img src='http://www.xpand-it.com/wp-content/uploads/2015/12/08-SampleBar2D.png'  alt='dashboard 1' width='250px' /> <img src='http://www.xpand-it.com/wp-content/uploads/2015/12/11-SampleFusionMaps.png'    alt='dashboard 1' width='250px' />
 
 <img src='http://www.xpand-it.com/wp-content/uploads/2015/12/10-SampleAngularGauge.png' alt='dashboard 1' width='250px' /> <img src='http://www.xpand-it.com/wp-content/uploads/2015/12/13-SampleMulti-SeriesLineChart.png'  alt='dashboard 1' width='250px' />
+
 Check the downloads release notes [ReleaseArtifacts](https://github.com/xpandit/pentaho-fc-plugin/wiki/ReleaseArtifacts).
 
 # Quick Start #
