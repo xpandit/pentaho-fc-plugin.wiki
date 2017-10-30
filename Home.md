@@ -1,12 +1,9 @@
 # Release 3.0.10 is available! #
 
 [![](http://img215.imageshack.us/img215/2140/downloadnoversion.png)](http://xpand-it.com/en/solutions-en/pentaho-fusioncharts-plugin-en)
+<img src='http://www.xpand-it.com/wp-content/uploads/2015/12/08-SampleBar2D.png'  alt='dashboard 1' width='250px' /> <img src='http://www.xpand-it.com/wp-content/uploads/2015/12/11-SampleFusionMaps.png'    alt='dashboard 1' width='250px' />
 
-<img src='http://img141.imageshack.us/img141/674/dashboard5.png'  alt='dashboard 1' width='250px' />
-<img src='http://img52.imageshack.us/img52/488/dashboard4.png'    alt='dashboard 1' width='250px' />
-<img src='http://img515.imageshack.us/img515/3138/fusionmaps.png' alt='dashboard 1' width='250px' />
-<img src='http://imageshack.us/a/img259/5381/fusionanalyzer.jpg'  alt='dashboard 1' width='250px' />
-
+<img src='http://www.xpand-it.com/wp-content/uploads/2015/12/10-SampleAngularGauge.png' alt='dashboard 1' width='250px' /> <img src='http://www.xpand-it.com/wp-content/uploads/2015/12/13-SampleMulti-SeriesLineChart.png'  alt='dashboard 1' width='250px' />
 Check the downloads release notes [ReleaseArtifacts](https://github.com/xpandit/pentaho-fc-plugin/wiki/ReleaseArtifacts).
 
 # Quick Start #
