@@ -89,6 +89,35 @@ To install the samples on the Pentaho User Console all you need to do is:
   1. Open Pentaho User Console (PUC)
   1. Open the browser perspective
   1. Inside the public folder create a folder plugin-samples, if it doesn't exist already
+     - **Pentaho 8+**
+        - Change the file _system/ImportHandlerMimeTypeDefinitions.xml_ to allow js and html files to be uploaded to the system. Add this handler at the bottom of file:
+
+        ```
+        <ImportHandler class="org.pentaho.platform.plugin.services.importer.RepositoryFileImportFileHandler">
+          <MimeTypeDefinitions>
+            <MimeTypeDefinition mimeType="text/plain" hidden="false" converter="streamConverter">
+              <extension>xfusion</extension>
+              <extension>js</extension>
+              <extension>html</extension>
+            </MimeTypeDefinition>
+          </MimeTypeDefinitions>
+        </ImportHandler>
+        ```
+
+        - Change the file _system/importExport.xml_ adding js and html in 1 place:
+        ```
+        <bean id="DefaultExportHandler" class="org.pentaho.platform.plugin.services.importexport.DefaultExportHandler">
+          <property name="repository" ref="unifiedRepository" />
+          <property name="localeExportList">
+            <list>
+                ...
+              <value>.xfusion</value>
+              <value>.js</value>
+              <value>.html</value>
+            </list>
+          </property>
+        </bean>
+        ```
   1. Click on upload and select the fusion_samples zip file
   1. A folder fusion-charts is created containing all the samples
 
