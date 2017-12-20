@@ -89,7 +89,7 @@ To install the samples on the Pentaho User Console all you need to do is:
   1. Open Pentaho User Console (PUC)
   1. Open the browser perspective
   1. Inside the public folder create a folder plugin-samples, if it doesn't exist already
-     - **Pentaho 8+**
+     - **Pentaho 7+**
         - Change the file _system/ImportHandlerMimeTypeDefinitions.xml_ to allow js and html files to be uploaded to the system. Add this handler at the bottom of file:
 
         ```
