@@ -70,7 +70,8 @@ Use the FusionCharts XT installation available in Tools -> FusionCharts Manager 
 
 ![FusionChartsInstallation](http://imagizer.imageshack.us/v2/640x480q90/923/lhdvgD.png)
 
-**OR** (if the option is not available in your version)
+#### Deprecated installation method
+If the previous method is not available in your version.
 
   1. Extract the zip files provided by FusionCharts Team
   1. If you are installing a package you'll need to do these steps for every file provided (charts, widgets, maps, ...)
